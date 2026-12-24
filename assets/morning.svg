@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 248" fill="none">
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffcc83"/><stop offset="1" stop-color="#ffe5ac"/>
+    </linearGradient>
+    <linearGradient id="fur" x2="0" y2="1">
+      <stop stop-color="#fffdf5"/><stop offset=".76" stop-color="#fff8e9"/><stop offset="1" stop-color="#ffe3c4"/>
+    </linearGradient>
+    <path id="spark" d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#efab51"/>
+    <g id="daisy">
+      <path d="M0 0Q3 12 -2 24" stroke="#79926b" stroke-width="2"/>
+      <path d="M1 18Q-10 18 -10 8Q-2 8 1 18M1 14Q4 4 12 6Q11 14 1 14" fill="#8fa777"/>
+      <path d="M-4 -5C-7 -17 7 -17 5 -5C17 -10 17 5 6 4C14 14 0 18 0 7C-6 18 -17 8 -6 3C-18 3 -12 -11 -4 -5" fill="#fffdf4"/>
+      <circle r="4" fill="#f6b64f"/>
+    </g>
+    <g id="sprig" fill="#88a17c">
+      <path d="M0 0Q-25 -31 -17 -56Q4 -44 0 0M-1 -4Q1 -35 20 -36Q21 -17 -1 -4M0 0Q-29 -2 -34 -24Q-13 -26 0 0"/>
+    </g>
+    <mask id="fade"><ellipse cx="280" cy="156" rx="275" ry="80" fill="white"/></mask>
+  </defs>
+  <circle cx="210" cy="124" r="82" fill="url(#sun)"/>
+  <g stroke="#f5b15f" stroke-width="4" stroke-linecap="round">
+    <path d="M115 106l-15 -3M129 72l-13 -9M156 44l-8 -12M191 30l-2 -15M224 29l4 -14"/>
+  </g>
+  <g fill="#fffcf5" stroke="#eddec7" stroke-width="2">
+    <path d="M61 131C43 130 51 109 67 112C68 87 104 83 111 107C124 100 137 110 136 118C158 118 159 131 146 131Z"/>
+    <path d="M374 92C359 92 367 76 380 77C382 62 397 59 408 65C422 37 459 51 458 76C475 72 489 91 468 92Z"/>
+  </g>
+  <use href="#spark" transform="translate(380 31) scale(.8)"/>
+  <use href="#spark" transform="translate(490 124)"/>
+  <use href="#spark" transform="translate(72 68) scale(.65)"/>
+  <path d="M373 116q7 -5 13 2q3 -9 12 -9M407 133q6 -5 12 0q2 -7 9 -8" stroke="#926b51" stroke-width="2.8" stroke-linecap="round"/>
+  <g mask="url(#fade)">
+    <path d="M0 219Q77 114 190 160T360 157Q472 117 560 222V250H0" fill="#dce6c5"/>
+    <path d="M0 219Q90 181 177 190Q287 204 371 174Q489 134 560 221V250H0" fill="#bdcfac"/>
+    <use href="#sprig" transform="translate(169 201) rotate(-25)"/>
+    <use href="#sprig" transform="translate(392 202) rotate(33) scale(1.12)"/>
+    <use href="#sprig" transform="translate(452 203) rotate(18) scale(.55)"/>
+    <use href="#sprig" transform="translate(98 211) rotate(-30) scale(.6)"/>
+    <path d="M0 224Q97 172 244 191T560 216V250H0" fill="#cfdbac"/>
+  </g>
+  <!-- Studio bunny -->
+  <g stroke="#614638" stroke-linejoin="round" stroke-width="4.5">
+    <path d="M221 125C207 104 183 50 205 43C228 34 248 83 254 105Q275 99 301 103C305 75 317 20 340 25C367 31 345 96 335 119C390 163 354 209 280 209C199 209 177 165 221 125Z" fill="url(#fur)"/>
+  </g>
+  <path d="M233 110C220 94 202 57 211 55C221 52 237 87 242 107ZM313 104C319 76 331 34 340 39C349 44 333 91 324 109Z" fill="#ffbba5"/>
+  <g fill="#ffb89b"><ellipse cx="227" cy="166" rx="15" ry="9"/><ellipse cx="332" cy="162" rx="15" ry="9"/></g>
+  <g stroke="#53382c" stroke-width="4.5" stroke-linecap="round">
+    <path d="M235 148q7 12 16 0M306 146q9 12 16 -1M269 160q5 9 11 0q6 9 11 -1"/>
+  </g>
+  <path d="M274 154Q280 151 286 154Q281 165 274 154" fill="#53382c"/>
+  <path d="M80 211Q241 170 487 209Q290 254 80 211" fill="#cfdbac"/>
+  <g fill="#fff6e5" stroke="#614638" stroke-width="4">
+    <path d="M220 200C212 179 247 172 252 194C257 211 224 212 220 200Z"/>
+    <path d="M308 195C311 173 344 178 341 198C339 211 305 211 308 195Z"/>
+  </g>
+  <use href="#daisy" transform="translate(120 172) rotate(-15) scale(.85)"/>
+  <use href="#daisy" transform="translate(182 192) rotate(15)"/>
+  <use href="#daisy" transform="translate(429 168) rotate(15) scale(.94)"/>
+  <use href="#daisy" transform="translate(377 199) rotate(-10) scale(.7)"/>
+  <g stroke="#93a978" stroke-width="3" stroke-linecap="round">
+    <path d="M65 203l-4 -4m10 4 2 -6M144 215l-5 -5m12 4 2 -7M278 223l-4 -5m10 5 3 -6M460 211l3 -6m-10 6 -3 -3"/>
+  </g>
+  <g fill="#f9c16e"><circle cx="149" cy="185" r="4"/><circle cx="406" cy="204" r="4"/><circle cx="476" cy="183" r="3"/><circle cx="83" cy="175" r="3"/></g>
+</svg>
